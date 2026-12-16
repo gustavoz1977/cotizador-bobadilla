@@ -168,6 +168,14 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:32px 5%}
   .hero-stats{bottom:28px;gap:24px}
 }
 </style>
+  <link rel="stylesheet" href="css/asistente.css">
+  <style>
+    /* Asistente: colores del taller; sin botón flotante de WhatsApp, la burbuja baja a la esquina */
+    :root { --asis-fondo: #f97316; --asis-acento: #c45c0a; }
+    .asis-lanzador { bottom: 22px; }
+    .asis-globo { bottom: 32px; }
+    @media (min-width: 521px) { .asis-panel { bottom: 86px; } }
+  </style>
 </head>
 <body>
 
@@ -415,5 +423,11 @@ document.addEventListener('keydown', e => {
   if (e.key === 'Escape') overlay.classList.remove('open');
 });
 </script>
+  <!-- Asistente virtual con IA (módulo asistente de plataforma; conocimiento en api/asistente/negocio.md) -->
+  <script src="js/asistente.js" defer
+    data-nombre="Taller Bobadilla"
+    data-saludo="¡Hola! Soy el asistente virtual del Taller Bobadilla. ¿Qué equipo necesita revisar o reparar?"
+    data-sugerencias="¿Qué servicios ofrecen?|¿Dónde están y qué horario tienen?|Necesito una cotización"
+    data-whatsapp="5215539449553"></script>
 </body>
 </html>
